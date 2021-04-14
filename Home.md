@@ -7,10 +7,9 @@
     <a href="#überblick">Überblick</a> •
     <a href="#documentation">Documentation</a> •
     <a href="https://github.com/masdot/cdp-corona-data-project/blob/main/LICENSE" >Licensing</a> •
-    <a href="#how-to-contribute">How to Contribute</a>
+    <a href="https://github.com/masdot/cdp-corona-data-project/blob/main/CONTRIBUTING.md">How to Contribute</a>
 </p>
-<hr/>
-
+<hr />
 
 # CDP - Corona data project
 
@@ -19,7 +18,7 @@
 [![Maintaner](https://img.shields.io/badge/maintainer-masdot-blue)](https://github.com/masdot)
 [![MIT license](https://img.shields.io/pypi/l/ansicolortags.svg)](https://github.com/masdot/cdp-corona-data-project/blob/main/LICENSE)
 
-
+[![made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
 
 <br />
 
@@ -42,5 +41,3 @@
 ## Documentation
 This section will be added soon.
 
-## How to contribute
-This section will be added soon.
