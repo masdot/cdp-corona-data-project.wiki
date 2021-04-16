@@ -3,35 +3,31 @@
 </p>
 
 <p align="center">
+    <a href="#objective-and-motivation-of-the-project">Objective & Motivation</a> •
     <a href="#overview">Overview</a> •
-    <a href="#überblick">Überblick</a> •
-    <a href="#documentation">Documentation</a> •
-    <a href="https://github.com/masdot/cdp-corona-data-project/blob/main/LICENSE" >Licensing</a> •
-    <a href="https://github.com/masdot/cdp-corona-data-project/blob/main/CONTRIBUTING.md">How to Contribute</a>
+    <a href="#further-documentation">Further Documentation</a> 
 </p>
-<hr />
+
+<hr/>
+<br />
 
 # CDP - Corona data project
 
 
-<br />
+## Objective and motivation of the project
 
-## Overview 🇺🇸 
-- Presentation of data related to the COVID-19 pandemic.
-- Updated automatically and multiple times a day.
-- Transparent publicly accessible data sources.
-- Detailed documentation
-- Free use of data, reports & plots under the [MIT-License](https://github.com/masdot/cdp-corona-data-project/blob/main/LICENSE)
+In December 2019, the first infections of a new type of lung disease occurred in Wuhan, China. In a short time, the regional outbreak became a global pandemic of the SARS-CoV-2 (Severe Acute Respiratory Syndrome Coronavirus 2) pathogen. The effects of the pandemic are being strongly experienced worldwide. This project has the goal of analysing the data on the corona pandemic. This will provide up-to-date information on the spread and control of Covid-19.
 
-<br>
+## Overview
+The project is still being actively developed. Participation is welcome. The project currently creates daily updated CSV files from the Corona data officially published by the RKI (Robert Koch Institute) in Germany. Furthermore, daily updated plots are created. These can be hotlinked in the same way as the CSV files, they are always updated.
 
-## Überblick 🇩🇪
-- Darstellung von Daten im Zusammenhang mit der Covid-19-Pandemie.
-- Mehrmals täglich automatisch aktualisiert.
-- Transparente öffentlich zugängliche Quellen 
-- Detaillierte Dokumentation
-- Freie Nutzung der Daten, Berichte & Plots nach [MIT-Lizenz](https://github.com/masdot/cdp-corona-data-project/blob/main/LICENSE)
+### Plots
+[age_group-cases-deaths.png](https://github.com/masdot/cdp-corona-data-project/blob/main/plots/rki/age_group-cases-deaths.png) - This diagram shows the current distribution of deaths and infections by age group. The plot is updated daily.
 
-## Documentation
+[timeseries.png](https://github.com/masdot/cdp-corona-data-project/blob/main/plots/rki/timeseries.png) - This plot shows the distribution of infections and deaths since the beginning of the pandemic. Both reporting date ('Meldedatum') and reference date ('Referenzdatum') are shown. The plot is updated daily.
+
+<!-- ### Data-CSV  -->
+
+## Further Documentation
 This section will be added soon.
 
