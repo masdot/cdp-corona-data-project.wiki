@@ -21,13 +21,9 @@ In December 2019, the first infections of a new type of lung disease occurred in
 ## Overview
 The project is still being actively developed. Participation is welcome. The project currently creates daily updated CSV files from the Corona data officially published by the RKI (Robert Koch Institute) in Germany. Furthermore, daily updated plots are created. These can be hotlinked in the same way as the CSV files, they are always updated.
 
-### Plots
-[age_group-cases-deaths.png](https://github.com/masdot/cdp-corona-data-project/blob/main/plots/rki/age_group-cases-deaths.png) - This diagram shows the current distribution of deaths and infections by age group. The plot is updated daily.
-
-[timeseries.png](https://github.com/masdot/cdp-corona-data-project/blob/main/plots/rki/timeseries.png) - This plot shows the distribution of infections and deaths since the beginning of the pandemic. Both reporting date ('Meldedatum') and reference date ('Referenzdatum') are shown. The plot is updated daily.
-
-<!-- ### Data-CSV  -->
-
 ## Further Documentation
-This section will be added soon.
+
+- [Plots](https://github.com/masdot/cdp-corona-data-project/wiki/plots)
+
+More content will be added soon.
 
